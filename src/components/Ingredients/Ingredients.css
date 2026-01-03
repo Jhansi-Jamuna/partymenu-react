@@ -1,0 +1,157 @@
+.ingredients-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.ingredients-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.back-button {
+  background: #f5f5f5;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.back-button:hover {
+  background: #e0e0e0;
+}
+
+.ingredients-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.dish-info {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.dish-name {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 10px 0;
+}
+
+.dish-description {
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+  font-size: 16px;
+}
+
+.ingredients-list {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.ingredients-list h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 20px 0;
+  border-bottom: 2px solid #4CAF50;
+  padding-bottom: 10px;
+}
+
+.ingredients-grid {
+  display: grid;
+  gap: 15px;
+}
+
+.ingredient-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border-left: 4px solid #4CAF50;
+  transition: background 0.3s ease;
+}
+
+.ingredient-item:hover {
+  background: #f0f0f0;
+}
+
+.ingredient-name {
+  font-weight: 500;
+  color: #333;
+  font-size: 16px;
+}
+
+.ingredient-quantity {
+  background: #4CAF50;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.error-message {
+  text-align: center;
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.error-message h2 {
+  color: #f44336;
+  margin-bottom: 20px;
+}
+
+.error-message .back-button {
+  background: #4CAF50;
+  color: white;
+  padding: 12px 24px;
+}
+
+.error-message .back-button:hover {
+  background: #45a049;
+}
+
+@media (max-width: 768px) {
+  .ingredients-container {
+    padding: 15px;
+  }
+  
+  .ingredients-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .dish-info,
+  .ingredients-list {
+    padding: 20px;
+  }
+  
+  .ingredient-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .ingredient-quantity {
+    align-self: flex-end;
+  }
+}
